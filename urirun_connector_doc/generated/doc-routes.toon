@@ -1,0 +1,6 @@
+# wellmanifest.registry/toon@1 projection=DOC_ROUTES_V1 schema=wellmanifest.registry/connectors/v1
+entries[4]{id,uri,source_kind,effects}:
+  doc://host/doctor/query/report,doc://host/doctor/query/report,connector,read
+  doc://host/engine/query/list,doc://host/engine/query/list,connector,read
+  doc://host/file/query/ocr,doc://host/file/query/ocr,connector,read
+  doc://host/file/query/text,doc://host/file/query/text,connector,read

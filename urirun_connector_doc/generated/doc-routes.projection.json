@@ -1,0 +1,62 @@
+{
+  "authority": "catalog_only_no_execution_grant",
+  "entries": [
+    {
+      "content_sha256": "sha256:df308e8aa6d98c1562885f2e9ea925cb5a5153e0f52d8071c520a1f8c9a7189e",
+      "effects": [
+        "read"
+      ],
+      "id": "doc://host/doctor/query/report",
+      "scheme": "doc",
+      "source_id": "DOC_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_doc/connector.manifest.json",
+      "uri": "doc://host/doctor/query/report"
+    },
+    {
+      "content_sha256": "sha256:df308e8aa6d98c1562885f2e9ea925cb5a5153e0f52d8071c520a1f8c9a7189e",
+      "effects": [
+        "read"
+      ],
+      "id": "doc://host/engine/query/list",
+      "scheme": "doc",
+      "source_id": "DOC_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_doc/connector.manifest.json",
+      "uri": "doc://host/engine/query/list"
+    },
+    {
+      "content_sha256": "sha256:df308e8aa6d98c1562885f2e9ea925cb5a5153e0f52d8071c520a1f8c9a7189e",
+      "effects": [
+        "read"
+      ],
+      "id": "doc://host/file/query/ocr",
+      "scheme": "doc",
+      "source_id": "DOC_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_doc/connector.manifest.json",
+      "uri": "doc://host/file/query/ocr"
+    },
+    {
+      "content_sha256": "sha256:df308e8aa6d98c1562885f2e9ea925cb5a5153e0f52d8071c520a1f8c9a7189e",
+      "effects": [
+        "read"
+      ],
+      "id": "doc://host/file/query/text",
+      "scheme": "doc",
+      "source_id": "DOC_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_doc/connector.manifest.json",
+      "uri": "doc://host/file/query/text"
+    }
+  ],
+  "entry_count": 4,
+  "generated_by": "wellmanifest-registry/0.1.0",
+  "grants_execution_authority": false,
+  "projection_id": "DOC_ROUTES_V1",
+  "schema": "wellmanifest.registry/projection/v1",
+  "source_dsl": "urirun_connector_doc/connector.registry.policy",
+  "spec_sha256": "sha256:125f75c75092d3a6860bdc85a986d1e1942f706d2356463ff63e8e87b6c6c190",
+  "target_schema": "wellmanifest.registry/connectors/v1",
+  "ttl": null
+}
